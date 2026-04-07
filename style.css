@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: darkblue; /* задний фон */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* сама “java штука” (canvas) */
+canvas {
+    background: white; /* белый фон внутри */
+    display: block;
+}

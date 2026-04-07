@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Aquarium Animation</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Center everything on the page */
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start; /* start from top */
+            min-height: 100vh;
+            background-color: #001f3f; /* dark blue */
+            font-family: Arial, sans-serif;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        /* Container for sentences in columns */
+        .columns {
+            display: flex;
+            flex-wrap: wrap; /* allow multiple lines if needed */
+            gap: 20px; /* space between columns */
+            justify-content: center; /* center horizontally */
+            margin-top: 20px;
+        }
+
+        .column {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 10px 15px;
+            border-radius: 8px;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        canvas {
+            margin-top: 40px; /* space between text and canvas */
+            border: 2px solid white; /* optional for visibility */
+        }
+    </style>
+</head>
+<body>
+
+<h1>Aquarium Animation</h1>
+
+<div class="columns">
+    <div class="column">Canvas Styling. Added CSS to center the canvas on the screen using flexbox and changed the background of the page to dark blue.</div>
+    <div class="column">Cos Calculations. Modified cos(y / 30) to cos(y / 60) to stretch the shape vertically and make it smoother.</div>
+    <div class="column">Vertical Position (e). Changed from y / 8 - 13 to y / 5 - 13, which spreads the structure more vertically.</div>
+    <div class="column">Distance Scaling (d). Adjusted divisor from 59 to 67 to slightly reduce intensity and make the shape less dense.</div>
+    <div class="column">Wave Function. Increased wave strength from (3 + 4 / d) to (6 + 9 / d), making the movement more dynamic and noticeable.</div>
+    <div class="column">Rotation Speed. Changed time influence from t / 18 to t / 35, slowing down the rotation for a smoother animation.</div>
+    <div class="column">Shape Proportions. Reduced vertical stretch from d * 9 to d * 5, making the organism more compact.</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+<script src="sketch.js"></script>
+
+</body>
+</html>
